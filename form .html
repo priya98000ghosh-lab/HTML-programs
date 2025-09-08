@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form-input tags</title>
+</head>
+<body>
+    <form action="/contact-me" >
+        <label for="user-name"> USER NAME :  </label>
+         <input type="text" id="user-name" placeholder="enter your user name" required="true"><br><br>
+        <label for="user-password"> PASSWORD : </label>
+         <input type="password" id="user-password" placeholder="enter your password" required="true" ><br>
+         <br>
+         <label for="date"> Enter today's date please : </label> 
+         <input type="date" id="date" required="true"><br>
+       <br>
+        <label for="input-file"> CHOOSE A FILE PLEASE : </label>
+        <input type="file" id="input-file" required="true"><br>
+        <br><label for="input-color"> CHOOSE A COLOR PLEASE : </label>
+        <input type="color" id="input-color"  required="true"><br>
+
+        <br><label for="input-price"> select price range : </label>
+        <input type="range" id="input-price"  required="true"><br>
+        <br><label for="input-button"> Click the botton if want : </label>
+        <input type="button" id="input-button" value="clicked" ><br>
+       <br> <p> select the gender please </p>
+        <label for="male"> male : </label>
+        <input type="radio" id="male" name="gender" value="male" ><br>
+        <br><label for="female"> female : </label>
+        <input type="radio" id="female" name="gender" value="female" ><br>
+        <br><label for="others"> others : </label>
+        <input type="radio" id="others" name="gender" value="others" ><br>
+<br> <p>please select your fruits</p>
+        <br><label for="banana"> banana: </label>
+        <input type="checkbox" id="banana" name="fruits" value="banana" ><br>
+        <br><label for="mango"> mango: </label>
+        <input type="checkbox" id="mango" name="fruits" value="mango" ><br>
+        <br><label for="litchi"> litchi: </label>
+        <input type="checkbox" id="litchi" name="fruits" value="litchi" ><br>
+
+        <br>
+        <label for="flowers"> choose a flower </label>
+        <select name="flower" id=" flowers">
+        <option value=" Rose"> Rose</option>
+        <option value="Tuberose">Tuberose</option>
+        <option value="Tulip">Tulip</option>
+        <option value="Sunflower">Sunflower</option>
+        </select><br><br>
+        <textarea name=" story" id=" story" cols="50" rows="5"> 
+         please write your opinion here
+        </textarea>
+      <br> <input type="submit" >
+    </form>
+</body>
+</html>
